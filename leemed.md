@@ -4,7 +4,7 @@
 ![alt text](image-3.png)
 
 ## terminal
-![alt text](image.png)
+![alt text](image-4.png)
 
 ## Datos y resultados 
 ![alt text](image-1.png)
